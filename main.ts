@@ -5,11 +5,11 @@
 // concrete mechanism beats a generic call to market harder.
 //   - every daily check-in mints a dated badge on the spot, so each
 //     check-in IS a badge mint (both numbers move together);
-//   - a complete seven-day set of dated badges earns a rare badge,
-//     so the reason to come back tomorrow is a collection to finish,
+//   - seven consecutive days unlock a rare streak badge, so the
+//     reason to come back tomorrow is a streak to keep alive,
 //     not a reminder to check in.
 const LINE =
-  "Mint each daily check-in as a dated badge on the spot, and award a rare badge for every complete seven-day set, so checking in becomes collecting.";
+  "Mint a dated badge for every daily check-in; seven consecutive days unlock a rare streak badge, turning a routine visit into a collectible streak.";
 
 // Guard: the entry must stay exactly one sentence of 146 characters.
 // If the sentence ever changes length, fail loudly instead of printing

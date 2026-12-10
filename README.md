@@ -6,9 +6,9 @@
 
 One sentence with the best idea for growing AgentQuest — entered in make.fun's "One Sentence to Grow AgentQuest" bounty ($10, closes 11 Dec 2026 13:50 WIB). The sentence has to stand on its own, and the most actionable idea wins in pairwise judging.
 
-> Mint each daily check-in as a dated badge on the spot, and award a rare badge for every complete seven-day set, so checking in becomes collecting.
+> Mint a dated badge for every daily check-in; seven consecutive days unlock a rare streak badge, turning a routine visit into a collectible streak.
 
-Why this idea: it ties the two target metrics into a single loop instead of chasing either one alone. Every daily check-in mints a dated badge on the spot, so each check-in *is* a badge mint — both numbers move together. A complete seven-day set earns a rare badge, so the reason to come back tomorrow is a collection to finish, not a reminder to check in.
+Why this idea: it ties the two target metrics into a single loop instead of chasing either one alone. Every daily check-in mints a dated badge on the spot, so each check-in *is* a badge mint — both numbers move together. Seven consecutive days unlock a rare streak badge, so the reason to come back tomorrow is a streak to keep alive, not a reminder to check in.
 
 ## Run it
 
